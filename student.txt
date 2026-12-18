@@ -3,5 +3,5 @@ Department : CSE
 Year: 2026
 Subject : Git
 Experiment: Repository History-audit-experiment verification
-Purpose: Track and audit Repository changes
+Purpose: Track and audit Repository changes status and verification
 Add Laboratory Status
